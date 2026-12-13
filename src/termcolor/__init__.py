@@ -6,6 +6,7 @@ __lazy_modules__ = {
     "termcolor",
     "termcolor.attrs",
     "termcolor.bg",
+    "termcolor.effects",
     "termcolor.fg",
     "termcolor.termcolor",
 }
@@ -38,6 +39,7 @@ from termcolor.bg import magenta as on_magenta
 from termcolor.bg import red as on_red
 from termcolor.bg import white as on_white
 from termcolor.bg import yellow as on_yellow
+from termcolor.effects import gradient, rainbow
 from termcolor.fg import (
     black,
     blue,
@@ -87,6 +89,7 @@ __all__ = [
     "dark",
     "dark_grey",
     "fg",
+    "gradient",
     "green",
     "grey",
     "italic",
@@ -115,6 +118,7 @@ __all__ = [
     "on_red",
     "on_white",
     "on_yellow",
+    "rainbow",
     "red",
     "reset",
     "reverse",
